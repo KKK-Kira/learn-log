@@ -1,0 +1,21 @@
+﻿  main.c
+E:\VS2022\Project1\Project1\main.c(52,14): warning C4013: “sub”未定义；假设外部返回 int
+E:\VS2022\Project1\Project1\main.c(68,14): warning C4013: “div_calc”未定义；假设外部返回 int
+E:\VS2022\Project1\Project1\main.c(68,14): warning C4244: “=”: 从“int”转换到“float”，可能丢失数据
+E:\VS2022\Project1\Project1\main.c(126,40): error C2065: “countE”: 未声明的标识符
+E:\VS2022\Project1\Project1\main.c(127,74): error C2065: “countE”: 未声明的标识符
+E:\VS2022\Project1\Project1\main.c(130,9): error C2086: “int n”: 重定义
+      E:\VS2022\Project1\Project1\main.c(15,6):
+      参见“n”的声明
+  
+E:\VS2022\Project1\Project1\main.c(17,2): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(21,3): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(37,3): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(45,4): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(51,4): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(57,4): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(63,4): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(94,3): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(135,2): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(137,2): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+E:\VS2022\Project1\Project1\main.c(241,28): warning C4013: “sqrt”未定义；假设外部返回 int
